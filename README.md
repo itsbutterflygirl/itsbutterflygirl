@@ -1,26 +1,35 @@
-# Hi, I'm Himanshu Kumari 🦋
+# Himanshu Kumari 🦋
+### Aspiring Red Teamer | Ethical Hacker in training
 
-Aspiring cybersecurity learner, learning ethical hacking the right way — authorized testing only.
+> Learning offensive security the right way — authorized testing only.
 
-## Currently learning
-- Linux terminal basics
-- How the web works: HTTP, cookies, sessions
-- Web security concepts (OWASP Top 10)
-- PortSwigger Web Security Academy labs
+## 🎯 Goal
+Become a cybersecurity professional and red teamer: understand how systems break, prove impact safely, and report responsibly.
 
-## My roadmap
-1. Linux & networking foundations
-2. HTML, CSS, JavaScript & SQL basics
-3. Web security labs and write-ups
-4. Authorized bug bounty programs with clear scope
-5. Responsible disclosure reports to vendors
+## 🛠️ Currently building skills in
+- **Linux** — terminal, permissions, networking tools
+- **Web fundamentals** — HTTP, cookies, sessions, APIs
+- **Web security** — OWASP Top 10 concepts
+- **Labs** — PortSwigger Web Security Academy
 
-## Rules I follow
-- Only test systems I own, practice labs, or programs with written authorization and clear scope
+## 🗺️ Roadmap
+- [ ] Linux & networking foundations
+- [ ] HTML, CSS, JavaScript, SQL basics
+- [ ] OWASP Top 10 + PortSwigger labs with write-ups
+- [ ] Burp Suite, curl, DevTools workflow
+- [ ] Authorized bug bounty (clear scope only)
+- [ ] Responsible disclosure reports to vendors
+- [ ] Red team fundamentals
+
+## 📌 Pinned work
+- **security-learning-notes** — my lab notes and write-ups, in my own words
+
+## 🛡️ My rules
+- Only systems I own, practice labs, or written authorization with clear scope
 - Never touch anyone else's data
-- Report findings privately and responsibly
+- Private, responsible reporting first
 
-## Connect
+## 🔗 Connect
 - Instagram: [@ig_butterfly_girl](https://www.instagram.com/ig_butterfly_girl)
 
-Dreamer | Hustler | Believer — spreading vibes & smiles ✨
+*Dreamer | Hustler | Believer*
