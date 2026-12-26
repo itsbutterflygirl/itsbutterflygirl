@@ -1,18 +1,22 @@
-# Himanshu Kumari 🦋
-### Aspiring Red Teamer | Ethical Hacker in training
+![Hooded butterfly logo](assets/media-generation-fix-the-mistakes-in-this-hoode-0-93bdf2eb-ad61-4f54-8d72-12f6c40fcc14.webp)
+
+# Himanshu Kumari 🦋 — Aspiring Red Teamer & Ethical Hacker in training
+
+**Focus:** web security • Linux • authorized bug bounty
 
 > Learning offensive security the right way — authorized testing only.
 
-## 🎯 Goal
-Become a cybersecurity professional and red teamer: understand how systems break, prove impact safely, and report responsibly.
+## 🚀 START HERE
+I'm learning how the web really works and how it breaks, step by step and in public:
 
-## 🛠️ Currently building skills in
 - **Linux** — terminal, permissions, networking tools
 - **Web fundamentals** — HTTP, cookies, sessions, APIs
 - **Web security** — OWASP Top 10 concepts
 - **Labs** — PortSwigger Web Security Academy
 
-## 🗺️ Roadmap
+My first repo: **[security-learning-notes](https://github.com/itsbutterflygirl/security-learning-notes)** — my lab notes and write-ups, in my own words. Next will come lab write-ups, and later small tools I build and understand.
+
+## 🗺️ ROADMAP
 - [ ] Linux & networking foundations
 - [ ] HTML, CSS, JavaScript, SQL basics
 - [ ] OWASP Top 10 + PortSwigger labs with write-ups
@@ -21,10 +25,10 @@ Become a cybersecurity professional and red teamer: understand how systems break
 - [ ] Responsible disclosure reports to vendors
 - [ ] Red team fundamentals
 
-## 📌 Pinned work
-- **security-learning-notes** — my lab notes and write-ups, in my own words
+## 🧭 PROOF, NOT PROMISES
+I only claim what I have practised and can explain. No fake certificates, badges, or skills — just honest notes from labs I actually do, mistakes included.
 
-## 🛡️ My rules
+## 🛡️ MY RULES
 - Only systems I own, practice labs, or written authorization with clear scope
 - Never touch anyone else's data
 - Private, responsible reporting first
