@@ -1,17 +1,18 @@
 # Credits & Reviews 🦋
 
 Himanshu Kumari — ethical hacker, cybersecurity researcher, aspiring red teamer.
-Portfolio: https://itsbutterflygirl.github.io
+Portfolio: https://itsbutterflygirl.github.io · Credits page: https://itsbutterflygirl.github.io/credits.html
+⭐ Leave a review / work with me: https://github.com/itsbutterflygirl/itsbutterflygirl/issues/1
 
 Vendor changelog credits, acknowledgements and reviews collect here as they are confirmed. Proof, not promises — nothing is listed before it is real and public.
 
 ## Acknowledgements
 
-_Coming soon — first reports are in responsible-disclosure process._
+_Coming soon — first reports are in responsible-disclosure process. The first credit joins here the moment it lands._
 
 ## Reviews
 
-_Vendors and clients: if I reported a valid issue to you and you were happy with the report, a short review here or on my GitHub profile means a lot. Thank you!_
+_Vendors and clients: if I reported a valid issue to you and you were happy with the report, a short review on the [review page](https://github.com/itsbutterflygirl/itsbutterflygirl/issues/1) means a lot. Thank you!_
 
 ## How I work
 
