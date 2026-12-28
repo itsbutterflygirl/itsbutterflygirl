@@ -8,7 +8,7 @@ Vendor changelog credits, acknowledgements and reviews collect here as they are 
 
 ## Acknowledgements
 
-_Coming soon — first reports are in responsible-disclosure process. The first credit joins here the moment it lands._
+- **WP Travel Engine** — 28 December 2026 · **Confirmed by vendor, release notes pending.** The vendor confirmed the reported vulnerability, said the fix will be included in the next plugin update, and confirmed my name, Himanshu Kumari, will appear in the release notes.
 
 ## Reviews
 
