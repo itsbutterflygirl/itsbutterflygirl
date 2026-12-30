@@ -46,6 +46,21 @@ reported privately with a clear fix — and retested when the patch ships.
 
 ---
 
+
+## ⚡ START HERE — 30-SECOND SCAN
+
+| | |
+| --- | --- |
+| **Role** | Ethical Hacker / Cybersecurity Researcher — WordPress & WooCommerce plugin security |
+| **Domains** | Payment bypass · checkout manipulation · IDOR / broken access control · unauthenticated upload · stored XSS |
+| **Proof** | 1 published changelog credit (WP Travel Engine 6.9.5, linked above) · 2 vendor-confirmed pending · registrations separate |
+| **Open source** | 4 flagship Python CLIs · 7 public repositories |
+| **Links** | [Portfolio](https://itsbutterflygirl.github.io) · [Credits](https://itsbutterflygirl.github.io/credits.html) · [Leave a review](https://github.com/itsbutterflygirl/itsbutterflygirl/issues/1) |
+
+**Three doors in:** 🛡️ [Security tools](#02--arsenal--flagship-projects) · 🏆 [Credits with proof](#04--recognition--credits) · 📬 [Work with me](#05--security-review--work-with-me)
+
+---
+
 ## 🪪 BUILDER PASS
 
 ```text
@@ -163,12 +178,21 @@ within an agreed, authorised scope; no automated attacks, no client data touched
 
 ---
 
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=itsbutterflygirl&show_icons=true&bg_color=0A0E1A&title_color=F85149&text_color=C9D1D9&icon_color=F85149&border_color=30363D)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsbutterflygirl&layout=compact&bg_color=0A0E1A&title_color=F85149&text_color=C9D1D9&border_color=30363D)
+
+</div>
+
 ## 📬 CONTACT
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/🌐_itsbutterflygirl.github.io-0A0E1A?style=for-the-badge&logoColor=F85149)](https://itsbutterflygirl.github.io)
 [![Credits](https://img.shields.io/badge/🏆_Credits_&_Registrations-0A0E1A?style=for-the-badge&logoColor=F85149)](https://itsbutterflygirl.github.io/credits.html)
+[![Email](https://img.shields.io/badge/📧_himanshukumari8920@gmail.com-0A0E1A?style=for-the-badge&logoColor=F85149)](mailto:himanshukumari8920@gmail.com)
 [![Review](https://img.shields.io/badge/⭐_Leave_a_Review-0A0E1A?style=for-the-badge&logoColor=F85149)](https://github.com/itsbutterflygirl/itsbutterflygirl/issues/1)
 
 ```text
