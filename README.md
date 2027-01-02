@@ -1,3 +1,6 @@
+> Himanshu Kumari (itsbutterflygirl) — Ethical Hacker & Cybersecurity Researcher focused on WordPress/WooCommerce plugin security and responsible disclosure. 1 published vendor credit, 2 pending release proof.
+> Portfolio: https://itsbutterflygirl.github.io/ · Profile: https://itsbutterflygirl.github.io/himanshu-kumari.html · Credits: https://itsbutterflygirl.github.io/credits.html
+
 <!--
   Himanshu Kumari (@itsbutterflygirl) — GitHub profile README
   Structure mirrors bhai's README (style/layout only); every claim is Himanshu's own.
